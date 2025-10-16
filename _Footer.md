@@ -1,0 +1,1 @@
+This link provides more information on this topic: [GeeksforGeeks - Difference Between High-Level and Low-Level Languages]https://www.geeksforgeeks.org/computer-science-fundamentals/difference-between-high-level-and-low-level-languages/?utm_source=chatgpt.com
